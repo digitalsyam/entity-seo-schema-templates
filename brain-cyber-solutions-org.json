@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Brain Cyber Solutions",
+  "alternateName": "Brain Cyber",
+  "url": "https://braincyber.com",
+  "logo": "https://braincyber.com/logo.png", 
+  "foundingDate": "2005",
+  "founder": {
+    "@type": "Person",
+    "name": "Syam K S",
+    "sameAs": "https://github.com/digitalsyam"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Your Office Address",
+    "addressLocality": "Ernakulam",
+    "addressRegion": "Kerala",
+    "postalCode": "Your Pin Code",
+    "addressCountry": "IN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+91-Your-Phone-Number",
+    "contactType": "customer service",
+    "areaServed": "IN",
+    "availableLanguage": ["en", "ml"]
+  },
+  "sameAs": [
+    "https://linkedin.com/company/braincybersolutions",
+    "https://facebook.com/braincybersolutions",
+    "https://twitter.com/braincyber"
+  ],
+  "knowsAbout": [
+    "Technical SEO",
+    "Entity-Based SEO",
+    "Generative Engine Optimization",
+    "Digital Marketing Strategy",
+    "AI-driven Marketing"
+  ]
+}
